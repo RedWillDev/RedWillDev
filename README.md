@@ -2,6 +2,10 @@
 
 J’aime autant les gadgets de Tony Stark que le silence du désert. [Ouvre la console Arc](https://redwilldev.github.io/RedWillDev/) pour activer le réacteur et explorer mes projets.
 
+## Mon activité GitHub
+
+[![Ultron tire sur mes contributions des 12 derniers mois. Stats publiques de RedWillDev.](ultron.gif)](https://github.com/RedWillDev?tab=overview)
+
 ## Dans mon atelier
 
 <details>
