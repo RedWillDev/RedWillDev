@@ -1,0 +1,38 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #080e18; color: #f9f6ec; font: 16px system-ui, sans-serif; --accent: #73ffeb }
+header,section,.controls { display: flex; align-items: center; gap: 12px }
+header,section { padding: 20px 5vw }
+header a { margin-right: auto; color: white }
+a { text-decoration: none; color: var(--accent); font-weight: 600 }
+a:hover { text-decoration: underline }
+button { cursor: pointer; color: inherit; background: #141d2a; border: 1px solid #536376; border-radius: 6px; min-height: 44px; padding: 0 16px; font: inherit }
+button:hover,button[aria-pressed=true] { border-color: var(--accent); color: var(--accent) }
+:focus-visible { outline: 3px solid white; outline-offset: 4px }
+.scene { position: relative; overflow: hidden; background: #101e34 }
+img { width: 100%; display: block; transition: filter 1s }
+.night img { filter: brightness(.55) saturate(.66) hue-rotate(184deg) }
+.title { position: absolute; bottom: 12%; left: 5%; text-shadow: 0 2px 12px black }
+span,b { font: bold 14px monospace; color: var(--accent); letter-spacing: 2px }
+h1 { font-size: clamp(36px,7vw,130px); line-height: 1; margin: 8px 0 0; letter-spacing: -.05em }
+#reactor { position: absolute; top: 65%; left: 82.7%; width: 16%; aspect-ratio: 1; transform: translate(-50%,-50%); background: radial-gradient(circle,#63ffde66,transparent 65%); border: none; border-radius: 50%; padding: 0 }
+#reactor i { position: absolute; inset: 0; border-radius: 50%; border: 2px dashed var(--accent); animation: rotate 12s linear infinite }
+#reactor i+i { inset: 6%; border-style: solid; border-right-color: transparent; border-left-color: transparent; animation-direction: reverse }
+#reactor b { position: absolute; bottom: -7%; left: 50%; transform: translateX(-50%); background: #071622; padding: 6px 12px; border-radius: 4px }
+#reactor[aria-pressed=true] { box-shadow: 0 0 6vw #4cfffa; background: radial-gradient(circle,#fff,#20eee54d 58%,transparent 70%) }
+#reactor[aria-pressed=true] i { animation-duration: 2s }
+@keyframes rotate { to { transform: rotate(360deg) } }
+.paused i { animation-play-state: paused !important }
+.paused img { transition: none }
+section { gap: 5vw; padding-block: 36px; align-items: flex-start }
+.controls button { font-size: 24px }
+h2 { font-size: clamp(28px,4vw,48px); margin: 8px 0 }
+p { max-width: 62ch; color: #c3ceda; line-height: 1.6 }
+@media (max-width: 650px) {
+  header { gap: 6px; font-size: 14px }
+  button { padding: 0 10px }
+  .scene { height: 320px }
+  img { height: 100%; width: 960px; position: absolute; right: -40px }
+  .title { bottom: auto; top: 10% }
+  #reactor { width: 150px; left: auto; right: 51px; transform: translateY(-50%) }
+  section { flex-direction: column }
+}

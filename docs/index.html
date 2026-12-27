@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RedDev · Console Arc</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<header>
+  <a href="https://github.com/RedWillDev">← GitHub / RedWillDev</a>
+  <button id="motion" aria-pressed="false">Pause</button>
+  <button id="night" aria-pressed="false">Nuit</button>
+</header>
+<main>
+  <div class="scene">
+    <img src="desert.webp" alt="Un acacia et des dunes sous les étoiles">
+    <div class="title"><span>CONSOLE ARC</span><h1>RedDev</h1></div>
+    <button id="reactor" aria-label="Activer le réacteur" aria-pressed="false">
+      <i></i><i></i><b>Activer</b>
+    </button>
+  </div>
+  <section aria-label="Projets">
+    <div class="controls">
+      <button id="prev" aria-label="Projet précédent">←</button>
+      <span id="counter"></span>
+      <button id="next" aria-label="Projet suivant">→</button>
+    </div>
+    <article aria-live="polite">
+      <span id="language"></span>
+      <h2 id="project"></h2>
+      <p id="description"></p>
+      <a id="link">Voir le code sur GitHub ↗</a>
+    </article>
+  </section>
+</main>
+<script src="console.js"></script>
+</body>
+</html>
