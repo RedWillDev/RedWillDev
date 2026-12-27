@@ -1,6 +1,5 @@
 [![RedDev · Ouvrir la console interactive Arc](arc.gif)](https://redwilldev.github.io/RedWillDev/)
 
-J’aime autant les gadgets de Tony Stark que le silence du désert. [Ouvre la console Arc](https://redwilldev.github.io/RedWillDev/) pour activer le réacteur et explorer mes projets.
 
 ## Mon activité GitHub
 
